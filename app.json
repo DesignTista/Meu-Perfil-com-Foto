@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "camera",
+    "name": "Cam App",
     "slug": "camera",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,17 +8,17 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#3cd0ff"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#3cd0ff"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
